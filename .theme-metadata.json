@@ -1,0 +1,44 @@
+{
+  "cyberpunk": {
+    "description": "Neon cyberpunk aesthetic with vibrant colors",
+    "category": "Gaming",
+    "primary_color": "#FF00F6",
+    "accent_color": "#00F6FF"
+  },
+  "minimal": {
+    "description": "Clean and minimal design for productivity",
+    "category": "Productivity", 
+    "primary_color": "#aaaaaa",
+    "accent_color": "#444444"
+  },
+  "tokyo-night": {
+    "description": "Dark theme inspired by Tokyo night skyline",
+    "category": "Dark",
+    "primary_color": "#7aa2f7",
+    "accent_color": "#bb9af7"
+  },
+  "retro": {
+    "description": "Vintage computing aesthetic",
+    "category": "Retro",
+    "primary_color": "#ff6b35",
+    "accent_color": "#f7931e"
+  },
+  "nature": {
+    "description": "Earth tones and natural colors",
+    "category": "Nature",
+    "primary_color": "#4a7c59",
+    "accent_color": "#8fbc8f"
+  },
+  "matrix": {
+    "description": "Green matrix-style hacker theme",
+    "category": "Hacker",
+    "primary_color": "#00ff00",
+    "accent_color": "#008f11"
+  },
+  "macOS": {
+    "description": "Clean Apple macOS aesthetic",
+    "category": "Minimal",
+    "primary_color": "#007AFF",
+    "accent_color": "#e5e5e7"
+  }
+}

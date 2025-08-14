@@ -1,0 +1,6 @@
+*.backup
+*.bak
+*-backup
+*.restored
+*.swp
+*.tmp
